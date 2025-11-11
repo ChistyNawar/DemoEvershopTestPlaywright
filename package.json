@@ -1,0 +1,13 @@
+{
+  "name": "playwright-practice",
+  "version": "1.0.0",
+  "description": "automation framework with playwright",
+  "main": "index.js",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  }
+}
