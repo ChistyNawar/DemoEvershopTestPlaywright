@@ -22,7 +22,7 @@ export default class Account {
     }
     
     async enterEmail(email){
-        await this.locator.email.click();
+        //await this.locator.email.click();
         await this.page.waitForTimeout(2000);
         await this.locator.email.type(email);
     }
@@ -40,6 +40,7 @@ export default class Account {
     }
 
     async clickLogout(){
+        //await this.locator.logout.waitFor({ state: 'visible' });
         await this.locator.logout.click();
     }
 

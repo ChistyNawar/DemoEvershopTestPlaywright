@@ -23,6 +23,7 @@ test.describe("Evershop site Account test suite", () => {
     test("Succesfully completed registration with valid information", async() => {
         await account.clickAccountIcon();
         await account.clickCreateAccount();
+        await page.waitForTimeout(2000);
         await account.enterFullName("Test Name");
         await page.waitForTimeout(2000);
         email = generateRandomEmail();
@@ -36,11 +37,13 @@ test.describe("Evershop site Account test suite", () => {
     test("Successfully logged out of Evershop", async() => {
         await page.waitForTimeout(2000);
         await account.clickAccountIcon();
+        //await page.pause();
         await account.clickLogout();
     })
 
     test("Succesfully logged in with valid information", async() => {
         await account.clickAccountIcon();
+
         await page.waitForTimeout(2000);
         await account.enterEmail(email);
         await account.enterPassword("password1234");

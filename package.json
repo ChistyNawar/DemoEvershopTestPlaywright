@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "automation framework with playwright",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "npx playwright test --headed",
+    "account": "npx playwright test tests/specs/account.spec.js --headed",
+    "search": "npx playwright test tests/specs/search.spec.js --headed"
+  },
   "author": "",
   "license": "ISC",
   "devDependencies": {
